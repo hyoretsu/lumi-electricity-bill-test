@@ -1,0 +1,27 @@
+// biome-ignore-all assist/source/useSortedKeys: order matters here
+{
+	"compilerOptions": {
+		"paths": {
+			"@decorators/*": ["./src/shared/decorators/*"],
+			"@infra/*": ["./src/infra/*"],
+			"@modules/*": ["./src/modules/*"],
+			"@utils/*": ["./src/shared/utils/*"],
+			"@shared/*": ["./src/shared/*"],
+
+			"~/*": ["./src/*"]
+		}
+	},
+	"exclude": ["build", "dist", "node_modules", "tmp", "**/*.spec.ts", "**/*.test.ts", "**/*.tmp.ts"],
+	"extends": ["@hyoretsu/configs/ts-nest"],
+	"include": [
+		"./*.cjs",
+		"./*.js",
+		"./*.mjs",
+		"./*.ts",
+		"scripts/*.ts",
+		"src/**/*.ts",
+		"src/**/*.tsx",
+		// Next.js
+		".next/types/**/*.ts"
+	]
+}

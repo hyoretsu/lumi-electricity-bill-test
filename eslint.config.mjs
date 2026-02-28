@@ -1,8 +1,3 @@
-import config from "@hyoretsu/configs/eslint";
+import config, { generateIgnores } from "@hyoretsu/configs/eslint";
 
-export default [
-	{
-		ignores: ,
-	},
-	...config,
-]
+export default [generateIgnores(), ...config];
